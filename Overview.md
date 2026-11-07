@@ -29,4 +29,4 @@ Repository: https://github.com/NMT81/aeld-final-project
 ## Member
 This project is implemented by only NMT81.
 ## Schedule
-[Schedule](../Schedule)
+[Schedule](Schedule)
