@@ -1,6 +1,6 @@
 > **Current active Sprint:** Sprint 1 (Nov 9 – Nov 16, 2026)
 >
-> **Current working task:**
+> **Current working task:** Unlink assignment3 repo
 >
 > **Current working issue (if any):**
 >
@@ -12,7 +12,7 @@
 
 | Sprint | Task | Assigned To | Status | Issue Link | Blockers |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Sprint 1 | Unlink assignment3 repo | `@NMT81` | :white_circle: Todo | None | None |
+| Sprint 1 | Unlink assignment3 repo | `@NMT81` | :yellow_circle: In Progress | None | None |
 | Sprint 1 | Port QEMU Buildroot to RPI3B | `@NMT81` | :white_circle: Todo | None | None |
 | Sprint 1 | Implement red, green LED | `@NMT81` | :white_circle: Todo | None | None |
 | Sprint 1 | Port PN7150 driver | `@NMT81` | :white_circle: Todo | None | None |
