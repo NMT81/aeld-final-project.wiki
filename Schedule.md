@@ -1,6 +1,6 @@
-> **Current active Sprint:** Sprint 1 (Nov 9 – Dec 12, 2026)
+> **Current active Sprint:** Sprint 2 (Dec 19 – Dec 22, 2026)
 >
-> **Current working task:** Write NFC ID to aesd-char
+> **Current working task:** Bring up wlan0
 >
 > **Current working issue (if any):** 
 >
@@ -16,9 +16,9 @@
 | Sprint 1 | Port QEMU Buildroot to RPI3B | `@NMT81` | :green_circle: Done | [#2](https://github.com/NMT81/aeld-final-project/issues/2#issue-6527884915) | None |
 | Sprint 1 | Implement red, green LED | `@NMT81` | :green_circle: Done | [#3](https://github.com/NMT81/aeld-final-project/issues/3#issue-6542206838) | None |
 | Sprint 1 | Port PN7150 driver | `@NMT81` | :green_circle: Done | [#4](https://github.com/NMT81/aeld-final-project/issues/4#issue-6797996900) | None |
-| Sprint 1 | Write NFC ID to aesd-char | `@NMT81` | :yellow_circle: In Progress | None | None |
-| Sprint 2 | Bring up wlan0  | `@NMT81` | :white_circle: Todo | None | None |
-| Sprint 2 | Auto connect to local netowrk  | `@NMT81` | :white_circle: Todo | None | None |
+| Sprint 1 | Write NFC ID to aesd-char | `@NMT81` | :green_circle: Done | [#5](https://github.com/NMT81/aeld-final-project/issues/5#issue-7117972981) | None |
+| Sprint 2 | Bring up wlan0  | `@NMT81` | :yellow_circle: In Progress | None | None |
+| Sprint 2 | Auto connect to local network  | `@NMT81` | :white_circle: Todo | None | None |
 | Sprint 2 | Implement web server  | `@NMT81` | :white_circle: Todo | None | None |
 | Sprint 3 | Implement POC  | `@NMT81` | :white_circle: Todo | None | None |
 
